@@ -192,3 +192,144 @@ p{
     text-align: left;
     margin-top: 10px;
 }
+
+.featured-episodes{
+    background-color: #1A0B2E;
+    padding: 60px 20px 100px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.episodes-cont{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.featured-episodes h1{
+    font-size: 44px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.episode-card{
+    background-color: #230E3D;
+    border-radius: 24px;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.thumb-box{
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.thumb-box img{
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.episode-card h3{
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.episode-card p{
+    font-size: 15px;
+    color: #A197B4;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.host-section{
+    background-color: #1A0B2E;
+    padding: 0px 20px 100px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.host-cont{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.host-section h1{
+    font-size: 44px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.host-card{
+    background-color: #230E3D;
+    border-radius: 32px;
+    padding: 48px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.host-info h2{
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.host-bio{
+    font-size: 15px;
+    color: #A197B4;
+    text-align: left;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.social-btn{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #2E1254;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-btn img{
+    width: 18px;
+    height: 18px;
+}
+
+@media (max-width: 768px) {
+    .host-card{
+        flex-direction: column;
+        padding: 30px;
+        text-align: center;
+    }
+    .host-info h2, .host-bio{
+        text-align: center;
+    }
+}
