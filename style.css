@@ -65,38 +65,32 @@ a:hover{
 .banner{
     background-color: #1A0B2E;
     background-image: url("./assets/hero-bg.png");
-    background-size: 100% auto;
-    background-position: center;
+    background-size: cover;
+    background-position: center 25%;
     background-repeat: no-repeat;
-    padding: 100px 0px;
+    padding: 80px 20px;
     margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .img{
-    margin-bottom: 50px;
-}
-
-h1{
-    font-size: 48px;
-    margin-bottom: 10px;
-    font-weight: bold;
-    text-align: center;
-}
-
-p{
-    font-size: 18px;
-    margin-bottom: 10px;
-    text-align: center;
-}
-
-.btns{
-    display: flex;
-    gap: 20px;
+    position: relative;
+    margin-bottom: 30px;
+    display: inline-flex;
     justify-content: center;
+    align-items: center;
+    width: auto;
+}
+
+.hero-circle-img{
+    max-width: 260px;
+    width: 100%;
+    height: auto;
 }
 
 .mic{
@@ -104,6 +98,89 @@ p{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    width: 44px;
+    height: auto;
+}
+
+.new-badge{
+    position: absolute;
+    top: 6%;
+    right: 8%;
+    background: #00FF88;
+    color: #0F0422;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 4px 14px;
+    border-radius: 20px;
+    box-shadow: 0 0 16px rgba(0, 255, 136, 0.8);
+    letter-spacing: 0.5px;
+}
+
+.btns{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.spotify-btn{
+    background: linear-gradient(135deg, #FF2A85 0%, #8A2BE2 50%, #FFC72C 100%);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.spotify-btn:hover{
+    transform: scale(1.03);
+}
+
+.spotify-btn img{
+    width: 20px;
+    height: 20px;
+}
+
+.spotify-btn span{
+    color: white;
+    font-weight: 700;
+}
+
+.subscribe-btn{
+    background: transparent;
+    border: 1.5px solid #00FF88;
+    color: #00FF88;
+    padding: 12px 24px;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.subscribe-btn:hover{
+    transform: scale(1.03);
+    background: rgba(0, 255, 136, 0.05);
+}
+
+.subscribe-btn img{
+    width: 20px;
+    height: 20px;
+}
+
+.subscribe-btn span{
+    color: #00FF88;
+    font-weight: 700;
 }
 
 
@@ -331,5 +408,266 @@ p{
     }
     .host-info h2, .host-bio{
         text-align: center;
+    }
+}
+
+.footer-section{
+    background-color: #1A0B2E;
+    background-image: url("./assets/footer-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px 80px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.footer-cont{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo{
+    height: 48px;
+    margin-bottom: 24px;
+}
+
+.footer-links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 28px;
+}
+
+.footer-link{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #A197B4;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.footer-link span{
+    color: #A197B4;
+}
+
+.footer-link:hover span{
+    color: #ffffff;
+}
+
+.copyright-text{
+    font-size: 14px;
+    color: #A197B4;
+    text-align: center;
+}
+
+.hamburger {
+    display: none;
+}
+
+.hamburger-icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+    
+    .nav-item, .nav-btn-box {
+        display: none !important;
+    }
+    
+    .hamburger {
+        display: block !important;
+    }
+    
+    .banner {
+        padding: 35px 12px !important;
+        background-size: 130% auto !important;
+        background-position: center 22% !important;
+    }
+
+    .hero-circle-img {
+        max-width: 175px !important;
+    }
+
+    .mic {
+        width: 32px !important;
+    }
+
+    .new-badge {
+        font-size: 10px !important;
+        padding: 2px 8px !important;
+        top: 2% !important;
+        right: 2% !important;
+    }
+    
+    .banner h1 {
+        font-size: 30px !important;
+        margin-bottom: 8px !important;
+    }
+    
+    .banner p {
+        font-size: 13px !important;
+        padding: 0 5px !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .btns {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        gap: 8px !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    .spotify-btn, .subscribe-btn {
+        padding: 8px 12px !important;
+        font-size: 12px !important;
+        gap: 5px !important;
+        white-space: nowrap !important;
+    }
+
+    .spotify-btn img, .subscribe-btn img {
+        width: 14px !important;
+        height: 14px !important;
+    }
+    
+    .about {
+        padding: 50px 20px;
+    }
+    
+    .about .content h1 {
+        font-size: 32px;
+    }
+    
+    .about .content p {
+        font-size: 15px;
+    }
+    
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 16px;
+        padding: 40px 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .card h1 {
+        font-size: 28px;
+    }
+    
+    .card p {
+        font-size: 13px;
+    }
+    
+    .why-choose {
+        padding: 50px 16px;
+        width: 100%;
+    }
+
+    .why-choose-cont {
+        width: 100% !important;
+    }
+    
+    .why-choose h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+    
+    .cards-cont {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 20px !important;
+    }
+
+    .col-span-1, .col-span-2, .right-cards, .why-card {
+        grid-column: span 1 / span 1 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .right-cards {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px !important;
+    }
+
+    .why-card {
+        padding: 24px;
+        width: 100% !important;
+    }
+
+    .featured-episodes {
+        padding: 50px 20px;
+    }
+
+    .featured-episodes h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .episode-card {
+        padding: 18px;
+    }
+
+    .host-section {
+        padding: 0 20px 50px 20px;
+    }
+
+    .host-section h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .host-card {
+        padding: 24px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .host-info {
+        align-items: center;
+        text-align: center;
+    }
+
+    .host-info h2 {
+        text-align: center;
+        font-size: 26px;
+    }
+
+    .host-bio {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .footer-section {
+        padding: 60px 20px 40px 20px;
+    }
+
+    .footer-logo {
+        height: 38px;
+    }
+
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px 24px;
     }
 }

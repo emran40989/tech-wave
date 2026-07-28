@@ -22,8 +22,11 @@
                     <li><a href="#">Host</a></li>
                 </ul>
             </div>
-            <div>
+            <div class="nav-btn-box">
                 <a class="btn" href="#">Subscribe</a>
+            </div>
+            <div class="hamburger">
+                <img src="./assets/hamburger-menu.png" alt="menu" class="hamburger-icon">
             </div>
         </div>
 
@@ -33,16 +36,23 @@
     <main>
         <div class="banner">
             <div class="img">
-                <img src="./assets/hero-circle.png" alt="">
-                <img class="mic" src="./assets/microphone.png" alt="">
+                <img src="./assets/hero-circle.png" alt="circle" class="hero-circle-img">
+                <img class="mic" src="./assets/microphone.png" alt="mic">
+                <span class="new-badge">NEW</span>
             </div>
 
             <div class="banner-content">
                 <h1>TechWave</h1>
-                <p>Your daily dose of tech insights, productivity and personal growth.</p>
+                <p>Your daily dose of tech insights, productivity hacks, and personal growth</p>
                 <div class="btns">
-                    <a class="btn" href="#">Listen on Spotify</a>
-                    <a class="btn" href="#">Subscribe</a>
+                    <a class="spotify-btn" href="#">
+                        <img src="./assets/spotify.png" alt="spotify">
+                        <span>Listen On Spotify</span>
+                    </a>
+                    <a class="subscribe-btn" href="#">
+                        <img src="./assets/message.png" alt="subscribe">
+                        <span>Subscribe</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -205,6 +215,30 @@
         </div>
     </main>
 
+    <footer class="footer-section bg-footer">
+        <div class="footer-cont flex flex-col items-center justify-center text-center">
+            <img src="./assets/TechWave.png" alt="TechWave" class="footer-logo">
+            <div class="footer-links flex flex-wrap items-center justify-center gap-6 md:gap-8 my-6">
+                <a href="#" class="footer-link flex items-center gap-2">
+                    <img src="./assets/spotify.png" alt="spotify" class="w-5 h-5">
+                    <span>Spotify</span>
+                </a>
+                <a href="#" class="footer-link flex items-center gap-2">
+                    <img src="./assets/apple-podcast.png" alt="apple podcast" class="w-5 h-5">
+                    <span>Apple Podcasts</span>
+                </a>
+                <a href="#" class="footer-link flex items-center gap-2">
+                    <img src="./assets/youtube-podcast.png" alt="youtube" class="w-5 h-5">
+                    <span>YouTube</span>
+                </a>
+                <a href="#" class="footer-link flex items-center gap-2">
+                    <img src="./assets/twitter.png" alt="twitter" class="w-5 h-5">
+                    <span>Twitter</span>
+                </a>
+            </div>
+            <p class="copyright-text">&copy; 2026 TechWave Podcast. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 
