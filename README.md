@@ -1,1 +1,1 @@
-assignment project
+techwave is a project made by html, css
